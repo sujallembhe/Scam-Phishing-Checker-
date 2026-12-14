@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SurakshaCheck India — Scam & Phishing Link Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">🇮🇳 Free Cyber Safety Tool • 100% Private (No Data Stored)</div>
+      <h1>🛡️ SurakshaCheck India</h1>
+      <p class="subtitle">
+        Check suspicious <strong>Website Links (URLs)</strong>, <strong>Fake Bank/Govt Domains</strong>, or <strong>UPI IDs</strong> before clicking or paying.
+      </p>
+    </header>
+
+    <main>
+      <div class="checker-box">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab('url')">🔗 Link / Website Check</button>
+          <button class="tab-btn" onclick="switchTab('upi')">💸 UPI ID Check</button>
+        </div>
+
+        <!-- URL Checker Input -->
+        <div id="url-panel" class="panel active">
+          <label for="urlInput">Paste suspicious link (WhatsApp, SMS, Email):</label>
+          <div class="input-group">
+            <input type="text" id="urlInput" placeholder="e.g. http://sbi-kyc-update-alert.xyz" />
+            <button onclick="analyzeURL()">Scan Link</button>
+          </div>
+          <div class="quick-examples">
+            <span>Test samples:</span>
+            <button class="sample-btn" onclick="testSample('http://sbi-kyc-verify.xyz/login')">Fake SBI Link</button>
+            <button class="sample-btn" onclick="testSample('https://www.onlinesbi.sbi')">Official SBI</button>
+            <button class="sample-btn" onclick="testSample('http://192.168.1.45/apk-download')">IP APK Link</button>
+          </div>
+        </div>
+
+        <!-- UPI Checker Input -->
+        <div id="upi-panel" class="panel">
+          <label for="upiInput">Enter UPI ID (VPA) to verify handle & scam keywords:</label>
+          <div class="input-group">
+            <input type="text" id="upiInput" placeholder="e.g. refund-claim@okicici or customercare@ybl" />
+            <button onclick="analyzeUPI()">Check UPI</button>
+          </div>
+          <div class="quick-examples">
+            <span>Test samples:</span>
+            <button class="sample-btn" onclick="testUpiSample('amazon-refund-support@ybl')">Scam Pattern UPI</button>
+            <button class="sample-btn" onclick="testUpiSample('rahul.sharma@okaxis')">Normal UPI</button>
+          </div>
+        </div>
+
+        <!-- Result Box -->
+        <div id="resultBox" class="result-box hidden"></div>
+      </div>
+
+      <!-- Emergency India Cyber Helpline Section -->
+      <section class="emergency-card">
+        <h2>🚨 Scam Ho Gaya Hai? Turant Ye Karein:</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>📞 Call 1930</h3>
+            <p>National Cyber Crime Helpline par turant call karein (Golden Hour ke andar paisa freeze ho sakta hai).</p>
+          </div>
+          <div class="card">
+            <h3>🌐 cybercrime.gov.in</h3>
+            <p>Official Indian government portal par online complaint darj karein.</p>
+          </div>
+          <div class="card">
+            <h3>🔒 Bank & UPI Block</h3>
+            <p>Apne bank ke customer care par call karke UPI aur netbanking temporarily freeze karwayein.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for Indian Cyber Awareness • Client-side analysis only (Zero data leaves your browser).</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
